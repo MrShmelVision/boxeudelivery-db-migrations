@@ -87,6 +87,7 @@ SELECT 'catalog_rolled_back';
             sql('catalogue-publication.sql')
             sql('remaining-triggers.sql')
             sql('parcel-expenses.sql')
+            sql('supplier-service-debt.sql')
             sql('catalogue-stock.sql')
             sql('goods-transfer.sql')
             sql('category-appearance.sql')

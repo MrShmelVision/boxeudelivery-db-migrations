@@ -40,6 +40,8 @@ SELECT pg_temp.verify((SELECT array_agg(c.relname || ':' || t.tgname ORDER BY c.
     'product_brand:website_catalog_brand_changed',
     'sales_request_line:sales_paid_composition_guard',
     'settlement_money_operation:sales_prepayment_retention',
+    'settlement_supplier_payout_allocation:supplier_payout_available_credit_guard',
+    'settlement_supplier_service_debt_allocation:supplier_service_debt_allocation_guard',
     'supplier_goods_entry:supplier_goods_article_number',
     'supplier_goods_entry:website_catalog_brand_changed',
     'supplier_goods_entry:website_catalog_changed',
